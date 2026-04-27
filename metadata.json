@@ -1,0 +1,6 @@
+{
+  "name": "Word Basket Junior Assistant",
+  "description": "An assistant app to help manage games of 'Word Basket Junior'. It handles dealing cards, tracking hands, and managing the play pile according to the game's rules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
